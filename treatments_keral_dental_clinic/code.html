@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Advanced Dental Treatments | Keral Dental</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#3a6285",
+                      "tertiary-container": "#004330",
+                      "surface-container-highest": "#e0e3e5",
+                      "tertiary": "#002b1d",
+                      "on-primary-fixed-variant": "#204a6b",
+                      "secondary": "#006684",
+                      "on-secondary-fixed": "#001f2a",
+                      "tertiary-fixed": "#67fcc6",
+                      "outline": "#72777e",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed": "#cee5ff",
+                      "on-error": "#ffffff",
+                      "on-background": "#191c1e",
+                      "surface-bright": "#f7f9fb",
+                      "on-tertiary-fixed": "#002116",
+                      "outline-variant": "#c2c7ce",
+                      "background": "#f7f9fb",
+                      "inverse-surface": "#2d3133",
+                      "on-error-container": "#93000a",
+                      "surface-container": "#eceef0",
+                      "surface-glass": "rgba(255, 255, 255, 0.7)",
+                      "surface-variant": "#e0e3e5",
+                      "soft-blue-wash": "#EDF9FF",
+                      "surface-container-low": "#f2f4f6",
+                      "inverse-primary": "#a3caf2",
+                      "on-primary-fixed": "#001d33",
+                      "secondary-fixed-dim": "#68d3ff",
+                      "inverse-on-surface": "#eff1f3",
+                      "on-surface-variant": "#42474e",
+                      "on-primary-container": "#81a8ce",
+                      "surface": "#f7f9fb",
+                      "primary": "#002741",
+                      "on-tertiary-container": "#00ba8a",
+                      "on-secondary-container": "#005a74",
+                      "on-secondary-fixed-variant": "#004d64",
+                      "secondary-container": "#68d3ff",
+                      "primary-fixed-dim": "#a3caf2",
+                      "tertiary-fixed-dim": "#44dfab",
+                      "on-tertiary": "#ffffff",
+                      "primary-container": "#0f3d5e",
+                      "dental-white": "#FFFFFF",
+                      "surface-dim": "#d8dadc",
+                      "surface-container-high": "#e6e8ea",
+                      "on-primary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface": "#191c1e",
+                      "secondary-fixed": "#bee9ff",
+                      "on-tertiary-fixed-variant": "#00513a",
+                      "error": "#ba1a1a",
+                      "error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-gap-mobile": "64px",
+                      "container-max": "1280px",
+                      "base": "8px",
+                      "section-gap-desktop": "120px"
+              },
+              "fontFamily": {
+                      "label-caps": ["Inter"],
+                      "display-lg": ["Manrope"],
+                      "body-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "headline-sm": ["Manrope"],
+                      "headline-md": ["Manrope"],
+                      "display-lg-mobile": ["Manrope"],
+                      "button-text": ["Manrope"]
+              },
+              "fontSize": {
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "button-text": ["16px", {"lineHeight": "20px", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Smooth Entrance Animations */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+      </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased pt-24 selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation (JSON Component) -->
+<header class="fixed top-0 w-full z-50 backdrop-blur-md bg-white/80 dark:bg-black/80 shadow-[0_20px_50px_rgba(15,61,94,0.08)] transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<a class="text-headline-sm font-headline-sm text-primary dark:text-primary-fixed" href="#">Keral Dental</a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors font-button-text text-button-text hover:scale-[1.02] duration-300" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors font-button-text text-button-text hover:scale-[1.02] duration-300" href="#">About</a>
+<a class="text-primary dark:text-secondary-fixed-dim font-bold border-b-2 border-primary dark:border-secondary-fixed-dim pb-1 font-button-text text-button-text hover:scale-[1.02] duration-300" href="#">Treatments</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors font-button-text text-button-text hover:scale-[1.02] duration-300" href="#">Doctors</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors font-button-text text-button-text hover:scale-[1.02] duration-300" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary font-button-text text-button-text px-6 py-3 rounded-xl hover:scale-[1.02] transition-transform duration-300 shadow-md">Book Appointment</button>
+</div>
+</header>
+<main class="w-full">
+<!-- Hero Section -->
+<section class="relative pt-section-gap-mobile md:pt-section-gap-desktop pb-section-gap-mobile md:pb-section-gap-desktop px-gutter flex flex-col items-center justify-center text-center overflow-hidden">
+<div class="absolute inset-0 -z-10 bg-soft-blue-wash rounded-b-[3rem] shadow-[0_20px_50px_rgba(15,61,94,0.05)]"></div>
+<div class="max-w-3xl mx-auto space-y-6 opacity-0 animate-fade-up">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary">Advanced Dental Treatments</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Experience world-class dental care with our comprehensive range of specialized treatments. Tailored solutions for a healthier, more confident smile.
+                </p>
+<!-- Search & Filters -->
+<div class="mt-8 flex flex-col sm:flex-row gap-4 items-center justify-center w-full max-w-2xl mx-auto">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full pl-12 pr-4 py-4 rounded-xl border-none bg-surface-container-lowest shadow-sm focus:ring-2 focus:ring-primary focus:outline-none font-body-md text-on-surface placeholder:text-outline-variant transition-all" placeholder="Search treatments..." type="text"/>
+</div>
+<select class="w-full sm:w-auto px-6 py-4 rounded-xl border-none bg-surface-container-lowest shadow-sm focus:ring-2 focus:ring-primary focus:outline-none font-body-md text-on-surface cursor-pointer">
+<option>All Categories</option>
+<option>Restorative</option>
+<option>Cosmetic</option>
+<option>Orthodontics</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Treatments Grid -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-gutter max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Treatment Card 1 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(15,61,94,0.05)] border border-outline-variant/30 hover:shadow-[0_30px_60px_rgba(15,61,94,0.1)] transition-all duration-300 group opacity-0 animate-fade-up delay-100 flex flex-col h-full">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A macro, ultra-high-resolution photograph of a pristine titanium dental implant resting on a sterile, reflective surface. Soft, cool, surgical lighting highlights the intricate threading of the implant. The background is a beautifully blurred, modern clinical setting with cool white and subtle blue tones, projecting advanced medical technology, hygiene, and precision engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmtMeLct-9PpFMNYfOBks2vNjoaCEdoaM6swgD6IKOInP4TypBLyuIeqToxSVl1f4sRPf7zRooeGaEcZHdPhl5fx36Pv_-eZsCp9d9QPSw1uhYItzOkMHuj9-u5N8_1Pnq0iEGY3XNvJEThCY13GAZbhnoWNaJ0N8FlBC1SRj-3DWMm_hchDJuoQPCo4Z7mpxlzDinBtWEyS3maTyTPeNQSJ_S_Y49p4v95ccVMoselbVRSuA3kCZW"/>
+<div class="absolute top-4 left-4 bg-surface-glass backdrop-blur-md px-3 py-1 rounded-full text-primary font-label-caps text-label-caps border border-white/50">Restorative</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Dental Implants</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Permanent, natural-looking replacements for missing teeth that restore full function and aesthetics.</p>
+<div class="space-y-2 mb-6">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-sm text-on-surface-variant">Treats: Missing teeth, bone loss</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-sm text-on-surface-variant">Benefits: Permanent solution, natural look</span>
+</div>
+</div>
+<button class="w-full py-3 rounded-xl border border-primary text-primary font-button-text text-button-text hover:bg-primary hover:text-on-primary transition-colors mt-auto">Book Consultation</button>
+</div>
+</article>
+<!-- Treatment Card 2 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(15,61,94,0.05)] border border-outline-variant/30 hover:shadow-[0_30px_60px_rgba(15,61,94,0.1)] transition-all duration-300 group opacity-0 animate-fade-up delay-200 flex flex-col h-full">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, inviting lifestyle photograph of a confident young professional smiling genuinely, showcasing perfect, straight teeth with clear aligners barely visible. The setting is a chic, sunlit modern office or cafe, bathed in natural light. The mood is aspirational, confident, and effortless, emphasizing the aesthetic and discreet nature of modern orthodontic solutions." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfchnfgttLaMDnmVpefSE3aCQsz4ijhsVaEsT22vgYSYe78s4dccX-Ryi_VYBFq0LpWNsfjEjQAM3ZjNHazbdJR_aLRaugFr-OpTAJyuCc7Xfup0MXO9K7vz6VAJm0fvKl-YQ0_pq7qI0nhqEwmnqezyI303C-l1Q1wpYwffhpcP9Dlob9O6d2N7i0zFh2TTfY8c3EFtt0JkMH-25-B5cqoKsdX64RiIAdoH65W_-E70cFJxD2ZNvU"/>
+<div class="absolute top-4 left-4 bg-surface-glass backdrop-blur-md px-3 py-1 rounded-full text-primary font-label-caps text-label-caps border border-white/50">Orthodontics</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Clear Aligners</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Invisible, removable aligners designed to progressively straighten teeth without traditional metal brackets.</p>
+<div class="space-y-2 mb-6">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-sm text-on-surface-variant">Treats: Crooked teeth, gaps, mild bite issues</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-sm text-on-surface-variant">Benefits: Discreet, removable, comfortable</span>
+</div>
+</div>
+<button class="w-full py-3 rounded-xl border border-primary text-primary font-button-text text-button-text hover:bg-primary hover:text-on-primary transition-colors mt-auto">Book Consultation</button>
+</div>
+</article>
+<!-- Treatment Card 3 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(15,61,94,0.05)] border border-outline-variant/30 hover:shadow-[0_30px_60px_rgba(15,61,94,0.1)] transition-all duration-300 group opacity-0 animate-fade-up delay-300 flex flex-col h-full">
+<div class="h-64 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An artistic, abstract close-up of a perfectly crafted porcelain veneer reflecting soft, diffused studio light. The background is a clean, minimal gradient of soft blue and pristine white. The image conveys themes of cosmetic perfection, luxury dental care, and flawless aesthetic design, focusing on the delicate translucency of the ceramic material." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSdNiw0g30y9C8IhyVgAJBoYW2pbAHBuR0vseSc3FLZDQ2gudLTr6YFp7q1qTsrpwkz28MOZo_5YDplkQZ9CxMZcYxKI8pLfuWQy1l4ZvRZYmomDa1EWm9IZlNMnqjAV3U9-ngu1AHxJijIpSyEiiSlkRy5jN231fAZlfCe4W8fc74XyqbzoW7YuwO7wDslShLA5putFiiR8j-qzObZybR6k6Q4AWX0097Bfia4XohrJEUuV2bsTFj"/>
+<div class="absolute top-4 left-4 bg-surface-glass backdrop-blur-md px-3 py-1 rounded-full text-primary font-label-caps text-label-caps border border-white/50">Cosmetic</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Smile Designing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex-grow">Comprehensive cosmetic enhancement using veneers, whitening, and contouring for a flawless smile.</p>
+<div class="space-y-2 mb-6">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-sm text-on-surface-variant">Treats: Discoloration, chipped teeth, uneven wear</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-lg">check_circle</span>
+<span class="font-body-md text-sm text-on-surface-variant">Benefits: Instant transformation, customized look</span>
+</div>
+</div>
+<button class="w-full py-3 rounded-xl border border-primary text-primary font-button-text text-button-text hover:bg-primary hover:text-on-primary transition-colors mt-auto">Book Consultation</button>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer (JSON Component) -->
+<footer class="w-full rounded-t-xl bg-primary dark:bg-surface-container-highest no-underline mt-section-gap-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-section-gap-desktop max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<span class="text-headline-md font-headline-md text-on-primary dark:text-primary">Keral Dental</span>
+<p class="font-body-md text-body-md text-on-primary/80 dark:text-on-surface-variant">© 2024 Keral Dental Clinic. All Rights Reserved.</p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-8 justify-start md:justify-end">
+<a class="font-body-md text-body-md text-on-primary/80 dark:text-on-surface-variant hover:text-secondary-container dark:hover:text-primary transition-colors duration-200" href="#">Treatments</a>
+<a class="font-body-md text-body-md text-on-primary/80 dark:text-on-surface-variant hover:text-secondary-container dark:hover:text-primary transition-colors duration-200" href="#">Doctors</a>
+<a class="font-body-md text-body-md text-on-primary/80 dark:text-on-surface-variant hover:text-secondary-container dark:hover:text-primary transition-colors duration-200" href="#">Locations</a>
+<a class="font-body-md text-body-md text-on-primary/80 dark:text-on-surface-variant hover:text-secondary-container dark:hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary/80 dark:text-on-surface-variant hover:text-secondary-container dark:hover:text-primary transition-colors duration-200" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<!-- SideNavBar (JSON Component - Floating Action Buttons) -->
+<nav class="fixed bottom-8 right-8 z-50 flex flex-col gap-4 items-end bg-transparent shadow-2xl animate-pulse-subtle transition-all">
+<div class="flex flex-col gap-4">
+<button aria-label="WhatsApp" class="bg-primary text-on-primary p-4 rounded-full hover:scale-110 transition-transform group relative flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined">chat</span>
+<span class="absolute right-full mr-4 bg-surface text-on-surface px-3 py-1 rounded shadow-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap font-label-caps text-label-caps hidden md:block">WhatsApp</span>
+</button>
+<button aria-label="Appointment" class="bg-tertiary text-on-tertiary p-4 rounded-full hover:scale-110 transition-transform group relative flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="absolute right-full mr-4 bg-surface text-on-surface px-3 py-1 rounded shadow-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap font-label-caps text-label-caps hidden md:block">Appointment</span>
+</button>
+</div>
+</nav>
+<script>
+        // Simple intersection observer for scroll animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-up');
+                    entry.target.style.opacity = '1';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('article, section h2, section p, .accordion-item').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+<script src="../site.js"></script>
+</body></html>

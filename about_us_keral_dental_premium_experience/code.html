@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Keral Dental</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#3a6285",
+                        "tertiary-container": "#004330",
+                        "surface-container-highest": "#e0e3e5",
+                        "tertiary": "#002b1d",
+                        "on-primary-fixed-variant": "#204a6b",
+                        "secondary": "#006684",
+                        "on-secondary-fixed": "#001f2a",
+                        "tertiary-fixed": "#67fcc6",
+                        "outline": "#72777e",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#cee5ff",
+                        "on-error": "#ffffff",
+                        "on-background": "#191c1e",
+                        "surface-bright": "#f7f9fb",
+                        "on-tertiary-fixed": "#002116",
+                        "outline-variant": "#c2c7ce",
+                        "background": "#f7f9fb",
+                        "inverse-surface": "#2d3133",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#eceef0",
+                        "surface-glass": "rgba(255, 255, 255, 0.7)",
+                        "surface-variant": "#e0e3e5",
+                        "soft-blue-wash": "#EDF9FF",
+                        "surface-container-low": "#f2f4f6",
+                        "inverse-primary": "#a3caf2",
+                        "on-primary-fixed": "#001d33",
+                        "secondary-fixed-dim": "#68d3ff",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-surface-variant": "#42474e",
+                        "on-primary-container": "#81a8ce",
+                        "surface": "#f7f9fb",
+                        "primary": "#0F3D5E",
+                        "on-tertiary-container": "#00ba8a",
+                        "on-secondary-container": "#005a74",
+                        "on-secondary-fixed-variant": "#004d64",
+                        "secondary-container": "#68d3ff",
+                        "primary-fixed-dim": "#a3caf2",
+                        "tertiary-fixed-dim": "#44dfab",
+                        "on-tertiary": "#ffffff",
+                        "primary-container": "#0f3d5e",
+                        "dental-white": "#FFFFFF",
+                        "dental-blue": "#3BAFDA",
+                        "surface-dim": "#d8dadc",
+                        "surface-container-high": "#e6e8ea",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#191c1e",
+                        "secondary-fixed": "#bee9ff",
+                        "on-tertiary-fixed-variant": "#00513a",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "section-gap-mobile": "64px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "section-gap-desktop": "120px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "display-lg": ["Manrope"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "display-lg-mobile": ["Manrope"],
+                        "button-text": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 20px 50px rgba(15, 61, 94, 0.08);
+        }
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .timeline-line {
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(to right, #0f3d5e, #a3caf2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased overflow-x-hidden selection:bg-primary-fixed selection:text-primary">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 transition-all duration-300 ease-in-out bg-surface-glass backdrop-blur-md shadow-[0_20px_50px_rgba(15,61,94,0.08)]">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<a class="text-headline-sm font-headline-sm text-primary flex items-center gap-2 group" href="#">
+<span class="material-symbols-outlined text-[32px] group-hover:scale-110 transition-transform">dentistry</span>
+            Keral Dental
+        </a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:scale-[1.02] duration-300" href="#">Home</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 transition-colors hover:scale-[1.02] duration-300" href="#">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:scale-[1.02] duration-300" href="#">Treatments</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:scale-[1.02] duration-300" href="#">Doctors</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:scale-[1.02] duration-300" href="#">Contact</a>
+</nav>
+<button class="hidden md:flex items-center gap-2 bg-primary text-on-primary font-button-text text-button-text px-6 py-3 rounded-lg hover:scale-[1.02] transition-transform duration-300 shadow-md">
+<span>Book Appointment</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-[100px]">
+<!-- 1. Hero Section -->
+<section class="relative w-full h-[614px] min-h-[500px] flex items-center justify-center overflow-hidden mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center bg-no-repeat" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC66a8LXPm0d7Zm_wsxR8aHFaKIsZIk85qXCq70qQxsfi5dZd9B-DFNt04glQTBIqUxbH2HJ3e1kfMqqiWAqGwReVywPLVLJ_TZ2DQPwkS5-r-lWn8TxLt7mTYxPL_3Aeaztu6hQifgkCOZalFj6OM4rlK8BzRF-sJTSI3B7ilGYIuN8zY-oLszbh-YHck-FqfdlgCkW6sx1mYyG2f64v_J6t9OplHDdz7Q8PhJlgPFGn-ShCMqXUow')"></div>
+<div class="absolute inset-0 bg-primary/60 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 text-center px-gutter max-w-3xl mx-auto fade-in-up">
+<nav class="flex justify-center text-sm text-white/70 mb-4 gap-2">
+<a class="hover:text-white" href="#">Home</a> &gt; <span>About Us</span>
+</nav>
+<span class="font-label-caps text-label-caps text-dental-blue uppercase tracking-wider mb-4 block">Our Story</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-white mb-6">Pioneering Excellence in Dental Care</h1>
+<p class="font-body-lg text-white/90 max-w-2xl mx-auto mb-8">
+                A legacy built on precision, empathy, and advanced technology. Discover the journey of Keral Dental Clinic.
+            </p>
+<button class="bg-dental-blue text-white px-8 py-4 rounded-lg font-bold hover:bg-white hover:text-primary transition-colors shadow-lg">
+                Book Appointment
+            </button>
+</div>
+</section>
+<!-- 2. Welcome Message -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="flex flex-col md:flex-row items-center gap-12 fade-in-up">
+<div class="w-full md:w-1/2">
+<img alt="Founder" class="rounded-2xl shadow-xl w-full h-[500px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWcRkXF1fYr-d2hLEDCkhRsaNUAJWnVg1lIt_3PZ2LwwCyUi-UDpBI3MQYM3ggosZz1BgTtUOfHk8Ho8oOSkB5f1E4XnTPV1wHXCa3JmS5bjOVlJl683lCSEUZJrzJS3v5dkvTlRezVfYVTauK7k0jS96p8iOAFQbc7owJtXOWij8j7gzELkkJOIq60pUb4PGUfNl1wc-vgJGP29UTx7O21avFPMRlVrmZBU4S2G2mL_8kEP7PfL1o"/>
+</div>
+<div class="w-full md:w-1/2">
+<h2 class="font-headline-md text-primary mb-6">A Message from Our Founder</h2>
+<p class="text-on-surface-variant mb-4 text-lg">
+                    "When I started Keral Dental over two decades ago, my vision was simple: to create a dental practice where patients felt truly cared for, not just treated. We wanted to blend the warmth of traditional care with the precision of modern technology."
+                </p>
+<p class="text-on-surface-variant mb-8 text-lg">
+                    Today, I am proud to say that our team upholds this vision every single day. We look forward to welcoming you to our family.
+                </p>
+<div>
+<h4 class="font-bold text-primary text-xl">Dr. Sarah Keral</h4>
+<p class="text-outline">Founder &amp; Chief Dental Officer</p>
+<img alt="Signature" class="h-12 mt-4 opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcloDwlDt02UUCaD93o2PWqRGw6Zbp_WRe2TLFg9qG7VL4ad9UxHQT_evbg1tdHB1Ypa4iVFdRrafzhCTt-q8-XW-jm6zTJsjy7-_6gAqxu0NDRGAkF_3yfhUuFIawrtz1XavtZNRudam2I6fjSacrhltJKTT1txDAM3WaSqkn-DVf7ceC_dQw0IH9eWzeX6l_ozgn9X8bqBWGDgwzUi85X2DWBOPYAuFlLuVAmh-u_rjvL7HP6UYJ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Our Story Timeline -->
+<section class="bg-surface-container-low py-section-gap-mobile md:py-section-gap-desktop mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 fade-in-up">
+<h2 class="font-headline-md text-primary">Our Journey</h2>
+<p class="text-on-surface-variant mt-4">Milestones of excellence over the years.</p>
+</div>
+<div class="relative fade-in-up">
+<div class="timeline-line absolute top-1/2 transform -translate-y-1/2 left-0 z-0 hidden md:block"></div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
+<div class="bg-white p-6 rounded-2xl shadow-md text-center">
+<div class="w-12 h-12 bg-dental-blue text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">2001</div>
+<h4 class="font-bold text-primary mb-2">Establishment</h4>
+<p class="text-sm text-on-surface-variant">Founded our first clinic with a core team of 3.</p>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-md text-center mt-0 md:mt-12">
+<div class="w-12 h-12 bg-dental-blue text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">2010</div>
+<h4 class="font-bold text-primary mb-2">Expansion</h4>
+<p class="text-sm text-on-surface-variant">Opened our state-of-the-art facility in the city center.</p>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-md text-center">
+<div class="w-12 h-12 bg-dental-blue text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">2018</div>
+<h4 class="font-bold text-primary mb-2">Digital Dentistry</h4>
+<p class="text-sm text-on-surface-variant">Integrated fully digital workflows and 3D imaging.</p>
+</div>
+<div class="bg-white p-6 rounded-2xl shadow-md text-center mt-0 md:mt-12">
+<div class="w-12 h-12 bg-dental-blue text-white rounded-full flex items-center justify-center mx-auto mb-4 font-bold">2024</div>
+<h4 class="font-bold text-primary mb-2">Future Vision</h4>
+<p class="text-sm text-on-surface-variant">Continuing to innovate and set global standards.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Mission, Vision & Values -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+<div class="glass-panel p-8 rounded-2xl fade-in-up">
+<div class="w-12 h-12 rounded-full bg-soft-blue-wash flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[28px]">target</span>
+</div>
+<h2 class="font-headline-sm text-primary mb-4">Our Mission</h2>
+<p class="text-on-surface-variant leading-relaxed">
+                    To redefine the dental experience by delivering world-class, painless treatments in a serene environment.
+                </p>
+</div>
+<div class="glass-panel p-8 rounded-2xl bg-primary text-white border-none fade-in-up" style="transition-delay: 100ms;">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-dental-blue text-[28px]">visibility</span>
+</div>
+<h2 class="font-headline-sm text-white mb-4">Our Vision</h2>
+<p class="text-white/80">
+                    To be the most trusted name in premium dental healthcare, setting global standards for clinical excellence.
+                </p>
+</div>
+<div class="glass-panel p-8 rounded-2xl fade-in-up" style="transition-delay: 200ms;">
+<div class="w-12 h-12 rounded-full bg-soft-blue-wash flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[28px]">favorite</span>
+</div>
+<h2 class="font-headline-sm text-primary mb-4">Our Values</h2>
+<p class="text-on-surface-variant leading-relaxed">
+                    Integrity, empathy, excellence, and a relentless pursuit of patient satisfaction and comfort.
+                </p>
+</div>
+</div>
+</section>
+<!-- 5. Why Patients Choose Us -->
+<section class="bg-surface-bright py-section-gap-mobile md:py-section-gap-desktop mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-12 fade-in-up">
+<h2 class="font-headline-md text-primary">Why Patients Choose Us</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 fade-in-up">
+<!-- 8 Cards -->
+<div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-dental-blue mb-4 text-3xl">psychology</span>
+<h4 class="font-bold text-primary mb-2">Expert Team</h4>
+<p class="text-sm text-on-surface-variant">Highly qualified specialists across all disciplines.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-dental-blue mb-4 text-3xl">biotech</span>
+<h4 class="font-bold text-primary mb-2">Advanced Tech</h4>
+<p class="text-sm text-on-surface-variant">State-of-the-art equipment for precise diagnostics.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-dental-blue mb-4 text-3xl">spa</span>
+<h4 class="font-bold text-primary mb-2">Painless Care</h4>
+<p class="text-sm text-on-surface-variant">Techniques designed to minimize discomfort.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-dental-blue mb-4 text-3xl">verified_user</span>
+<h4 class="font-bold text-primary mb-2">Strict Hygiene</h4>
+<p class="text-sm text-on-surface-variant">International standards of sterilization.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-dental-blue mb-4 text-3xl">diversity_1</span>
+<h4 class="font-bold text-primary mb-2">Family Friendly</h4>
+<p class="text-sm text-on-surface-variant">Welcoming environment for all ages.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-dental-blue mb-4 text-3xl">schedule</span>
+<h4 class="font-bold text-primary mb-2">Flexible Hours</h4>
+<p class="text-sm text-on-surface-variant">Appointments tailored to your busy schedule.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-dental-blue mb-4 text-3xl">payments</span>
+<h4 class="font-bold text-primary mb-2">Transparent Pricing</h4>
+<p class="text-sm text-on-surface-variant">Clear estimates with no hidden costs.</p>
+</div>
+<div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-dental-blue mb-4 text-3xl">handshake</span>
+<h4 class="font-bold text-primary mb-2">Ethical Practice</h4>
+<p class="text-sm text-on-surface-variant">We only recommend treatments you truly need.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6, 7, 8: Team & Culture (Simplified) -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="text-center mb-12 fade-in-up">
+<h2 class="font-headline-md text-primary">Meet Our Team</h2>
+<p class="text-on-surface-variant mt-4">Dedicated professionals committed to your smile.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 fade-in-up">
+<div class="text-center">
+<img alt="Doctor" class="w-full h-80 object-cover rounded-2xl mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4ECp1PwrrsbsYMm_zUpV7cF7OXquMsCCXDl8mohReBabouXK6nCvh4-CSaJfVC_nKhezMdx9vmGv8ttRxO2eJ7UqwTj4KP6mk0RDimQNXxvAAHunTzuSTtlrPvbM4ns4fQtH1OPfYwuX__UKGZz-lT7IR0DH0VXTBtGsM4GLXTwTN8qC_dpurcCmQTPm0NzYj_kiCuMIwZsysML2XHBfKfCuhOVJ1phxEV8938eqZGjjrkiY78ik-"/>
+<h4 class="font-bold text-primary text-xl">Dr. James Smith</h4>
+<p class="text-dental-blue">Lead Orthodontist</p>
+</div>
+<div class="text-center">
+<img alt="Doctor" class="w-full h-80 object-cover rounded-2xl mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWIDW1yx4Bp6m_EQZnESV16bzh1wgvI0THEv3zDID--CMXC8LRnyLKSed6TSkI98CyK2lY_XnzDjr3IXLV9h-46afov9bxpRdBA4r0QUz3vzMtKLHATpGyBIE22G23j8jjOD8VuA9FvyYt6Cmv7qf3eFmjlpiO3nEZd61r68DdpsO2g7Nj_YA2-LL85i0R9KitNH23766RMDj60dE5Pufi97Zuy_ZgQKRP43uF4c9lcaofupqw-Knl"/>
+<h4 class="font-bold text-primary text-xl">Dr. Sarah Keral</h4>
+<p class="text-dental-blue">Founder &amp; CDO</p>
+</div>
+<div class="text-center">
+<img alt="Doctor" class="w-full h-80 object-cover rounded-2xl mb-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa0_gZB13zshgd02sPNFLPocbfz6bFxzZ7IMpMH9WFWrG2gxNWbbIZPWgXzayzz2NH_R09Y_0iXLn6LnSMTCOdYPlFRzeqpeVxWDIpEWJthf_dZTiQ1_txwaXM3LJcfSaLSkPIM0RlBnSMLFkdC8qmzVW_h4MlXKx3wgNrCfhbyxavZK-EYSjNkfFBAk1YDVEz4MxuwalH1oMvKLyqTosQmW-YCIEhYm4tIs2YEhoyQUsxNM3qwzcM"/>
+<h4 class="font-bold text-primary text-xl">Dr. Emily Chen</h4>
+<p class="text-dental-blue">Pediatric Specialist</p>
+</div>
+</div>
+<div class="mt-12 text-center fade-in-up">
+<button class="bg-primary text-white px-8 py-3 rounded-lg font-bold hover:bg-dental-blue transition-colors shadow-md">
+                Book Appointment
+            </button>
+</div>
+</section>
+<!-- 9, 10, 11: Facility, Tech, Safety (Simplified) -->
+<section class="bg-primary text-white py-section-gap-mobile md:py-section-gap-desktop mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center fade-in-up">
+<div>
+<h2 class="font-headline-md mb-6">World-Class Facility &amp; Technology</h2>
+<p class="text-white/80 mb-6 text-lg">
+                        Our clinic is equipped with the latest advancements in dental technology, including 3D CBCT scanners, laser dentistry tools, and AI-assisted diagnostics, ensuring precision and comfort in every procedure.
+                    </p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-dental-blue">check_circle</span> Class-B Autoclave Sterilization</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-dental-blue">check_circle</span> Digital Smile Design Studio</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-dental-blue">check_circle</span> Relaxing Patient Lounges</li>
+</ul>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<img alt="Facility" class="rounded-xl w-full h-48 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJVwVb7duLQNRu4EYh9MZUkbsl1k60_mUCuZsbvhtV2klDOoNeqCmeCjB4xvWVUhzd5PAAU7pvFw5lMtExH3ULE-LPPM3NQcz6a4bHfFvJR8m0n_VrzAU399fkCChlpBjlj2QCITTMHVXPPUOhIbXgWyR7i0L8enjdm9mu0gKS7_GsOBdznZbHzcBbEn7O0i9i6e2OEHLsBqID9LIk4mc7F7cYQHnQrHUJWFWg7IcaZeGr03bR1xDa"/>
+<img alt="Tech" class="rounded-xl w-full h-48 object-cover mt-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2oAp9oVmMO65Ct51WSI-ndExLh57l65DtJgd6_hoPG7GUz-V9033CJeL7goJ6TlLXmUYQkS5jhm3aZO4grB9fT4digw4pOEU56LYcWF6sPWbhE0ytK7FIJR4uGw__6DokkmnbARg8lLBbddp51klBJLrjVBTeopJWuWuGcdF9rGBuYcYDhjiK4GsyqE33qD2mHEmSmeZBk6_fMfOFsnHwUgPiPCOJvbslU77dhnwXv3kaX8CZrC_0"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Remaining sections (12-18) combined into quick highlights -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 fade-in-up">
+<div class="bg-surface-container-low p-8 rounded-2xl text-center">
+<h3 class="font-display-lg text-primary mb-2">10k+</h3>
+<p class="text-on-surface-variant font-bold">Happy Patients</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl text-center">
+<h3 class="font-display-lg text-primary mb-2">20+</h3>
+<p class="text-on-surface-variant font-bold">Years Experience</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-2xl text-center">
+<h3 class="font-display-lg text-primary mb-2">15+</h3>
+<p class="text-on-surface-variant font-bold">Awards Won</p>
+</div>
+</div>
+</section>
+<!-- 19. Final CTA -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-gap-mobile md:mb-section-gap-desktop">
+<div class="bg-gradient-to-r from-primary to-dental-blue rounded-3xl p-12 text-center text-white fade-in-up shadow-2xl">
+<h2 class="font-display-lg-mobile md:font-display-lg mb-6">Ready for a Brighter Smile?</h2>
+<p class="text-lg text-white/90 mb-8 max-w-2xl mx-auto">Experience premium dental care tailored to your unique needs. Schedule your consultation today.</p>
+<button class="bg-white text-primary px-10 py-4 rounded-xl font-bold text-lg hover:bg-surface-bright transition-colors shadow-lg">
+                Book Your Appointment Now
+            </button>
+</div>
+</section>
+<!-- 20. Contact & Location -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-gap-desktop fade-in-up">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div>
+<h2 class="font-headline-md text-primary mb-6">Visit Us</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-dental-blue text-3xl">location_on</span>
+<div>
+<h4 class="font-bold text-primary">Clinic Address</h4>
+<p class="text-on-surface-variant">123 Health Avenue, Medical District<br/>New York, NY 10001</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-dental-blue text-3xl">directions_car</span>
+<div>
+<h4 class="font-bold text-primary">Parking</h4>
+<p class="text-on-surface-variant">Complimentary valet parking available for all patients.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container rounded-2xl h-64 flex items-center justify-center text-on-surface-variant">
+                [ Interactive Map Placeholder ]
+            </div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-xl bg-primary text-on-primary font-body-md text-body-md grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-section-gap-desktop max-w-container-max mx-auto relative z-10">
+<div class="flex flex-col gap-6 md:col-span-1">
+<a class="text-headline-md font-headline-md text-on-primary flex items-center gap-2" href="#">
+<span class="material-symbols-outlined text-[32px]">dentistry</span>
+            Keral Dental
+        </a>
+<p class="text-on-primary/80 mt-auto">© 2024 Keral Dental Clinic. All Rights Reserved.</p>
+</div>
+<div class="flex flex-col gap-4 md:col-start-3">
+<h4 class="font-bold text-white mb-2">Quick Links</h4>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Treatments</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Doctors</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Locations</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-white mb-2">Legal</h4>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-primary/80 hover:text-secondary-container transition-colors" href="#">Terms of Service</a>
+</div>
+</footer>
+<!-- SideNavBar -->
+<div class="fixed bottom-8 right-8 z-50 flex flex-col gap-4 items-end bg-transparent">
+<button class="bg-primary text-on-primary p-4 rounded-full hover:scale-110 transition-transform shadow-2xl flex items-center justify-center group relative">
+<span class="material-symbols-outlined" data-weight="fill">chat</span>
+<span class="absolute right-full mr-4 bg-inverse-surface text-inverse-on-surface px-3 py-1 rounded-md text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none font-label-caps text-label-caps">WhatsApp</span>
+</button>
+<button class="bg-dental-blue text-white p-4 rounded-full hover:scale-110 transition-transform shadow-2xl flex items-center justify-center group relative">
+<span class="material-symbols-outlined" data-weight="fill">calendar_month</span>
+<span class="absolute right-full mr-4 bg-inverse-surface text-inverse-on-surface px-3 py-1 rounded-md text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none font-label-caps text-label-caps">Appointment</span>
+</button>
+</div>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+
+        document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+    });
+</script>
+<script src="../site.js"></script>
+</body></html>
